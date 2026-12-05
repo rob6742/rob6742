@@ -1,5 +1,5 @@
 # 💫 About Me:
-open source dev & Application Developer <br>currently learning:<br>.NET GTK embedded systems<br>1 commit per year
+open source dev & Application Developer <br>currently learning:<br> GTK embedded systems<br>1 commit per year
 
 
 # 💻 Tech Stack:
@@ -14,9 +14,6 @@ open source dev & Application Developer <br>currently learning:<br>.NET GTK embe
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rob6742&limit=5&theme=nord&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=rob6742&icon=0&color=0)](https://visitcount.itsvg.in)
