@@ -15,4 +15,10 @@ open source dev & Application Developer <br>currently learning:<br> GTK embedded
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/rob6742/rob6742/snake-output/snake.svg" alt="Snake animation" />
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rob6742/rob6742/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rob6742/rob6742/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rob6742/rob6742/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
