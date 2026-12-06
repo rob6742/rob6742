@@ -15,4 +15,4 @@ open source dev & Application Developer <br>currently learning:<br> GTK embedded
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img data-importer="snake" src="https://raw.githubusercontent.com/rob6742/rob6742/snake-output/snake.svg" alt="Snake animation" />
